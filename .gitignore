@@ -1,0 +1,6 @@
+client_secret*.json
+token.json
+etat_*.json
+rapport_*.csv
+__pycache__/
+.~lock.*#
